@@ -11,6 +11,7 @@
 | Total Test Cases | 20 |
 | Passed | 5 |
 | Failed | 15 |
+| Not Executed | 0 |
 | Pass Rate | 25% |
 | Overall Result | FAILED |
 
@@ -43,6 +44,17 @@ A total of 20 test cases were executed during manual and exploratory testing.
 Five test cases passed, while 15 test cases failed due to functional and usability issues identified during testing.
 
 The overall pass rate was 25%.
+
+### Test Execution by Module
+
+| Module | Total | Passed | Failed | Pass Rate |
+|---|---:|---:|---:|---:|
+| Authentication | 4 | 1 | 3 | 25% |
+| Product and Shopping Cart | 5 | 2 | 3 | 40% |
+| Address Management | 5 | 1 | 4 | 20% |
+| Checkout and Payment | 3 | 1 | 2 | 33.3% |
+| User Profile | 3 | 0 | 3 | 0% |
+| **Total** | **20** | **5** | **15** | **25%** |
 
 ## Defect Summary
 
@@ -78,5 +90,7 @@ The testing identified 10 defects that require further investigation and correct
 Manual functional and exploratory testing of the Navch Android application was completed.
 
 The testing identified several issues affecting important application features, particularly authentication, shopping cart persistence, address management, checkout, payment selection, and profile data persistence.
+
+The module-level results show that User Profile and Address Management had the lowest pass rates during initial testing.
 
 The results provide a documented overview of the application's current behavior and a starting point for future bug fixes and retesting.
