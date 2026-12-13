@@ -45,7 +45,7 @@ The form closed when the user tapped outside it, causing the entered information
 
 ## Related Bug
 
-NAVCH-006
+BUG-006
 
 ## Status
 

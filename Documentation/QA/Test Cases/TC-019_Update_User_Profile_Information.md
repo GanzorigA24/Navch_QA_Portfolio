@@ -45,7 +45,7 @@ Profile updates were not reliably retained. The previously saved information ret
 
 ## Related Bug
 
-NAVCH-010
+BUG-010
 
 ## Status
 

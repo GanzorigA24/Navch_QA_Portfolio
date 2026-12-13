@@ -48,7 +48,7 @@ The application displayed an "Invalid credentials" message even though the enter
 
 ## Related Bug
 
-NAVCH-002
+BUG-002
 
 ## Status
 

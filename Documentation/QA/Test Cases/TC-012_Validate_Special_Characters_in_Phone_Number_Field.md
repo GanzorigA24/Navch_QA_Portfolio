@@ -44,7 +44,7 @@ The application crashed after special characters were entered in the phone numbe
 
 ## Related Bug
 
-NAVCH-005
+BUG-005
 
 ## Status
 

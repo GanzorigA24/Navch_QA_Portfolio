@@ -47,7 +47,7 @@ The previously saved profile information was displayed instead of the updated in
 
 ## Related Bug
 
-NAVCH-010
+BUG-010
 
 ## Status
 

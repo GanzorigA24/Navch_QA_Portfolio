@@ -45,7 +45,7 @@ The newly saved address did not appear immediately after saving. It became visib
 
 ## Related Bug
 
-NAVCH-004
+BUG-004
 
 ## Status
 

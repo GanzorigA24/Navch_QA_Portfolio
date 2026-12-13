@@ -45,7 +45,7 @@ The keyboard covered the profile input field, making it difficult to view and ed
 
 ## Related Bug
 
-NAVCH-009
+BUG-009
 
 ## Status
 

@@ -44,7 +44,7 @@ The payment options were unresponsive and could not be selected.
 
 ## Related Bug
 
-NAVCH-008
+BUG-008
 
 ## Status
 

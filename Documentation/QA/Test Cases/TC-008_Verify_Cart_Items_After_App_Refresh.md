@@ -46,7 +46,7 @@ Some previously added products remained after refreshing, but newly added produc
 
 ## Related Bug
 
-NAVCH-003
+BUG-003
 
 ## Status
 

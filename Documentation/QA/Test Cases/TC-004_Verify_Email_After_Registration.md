@@ -44,7 +44,7 @@ No email verification message was received in the registered email account.
 
 ## Related Bug
 
-NAVCH-002
+BUG-002
 
 ## Status
 

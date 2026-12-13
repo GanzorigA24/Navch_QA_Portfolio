@@ -44,7 +44,7 @@ The previously added cart items were lost after restarting the application.
 
 ## Related Bug
 
-NAVCH-003
+BUG-003
 
 ## Status
 

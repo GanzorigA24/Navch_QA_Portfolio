@@ -46,7 +46,7 @@ The application did not provide a clear warning indicating that the email addres
 
 ## Related Bug
 
-NAVCH-002
+BUG-002
 
 ## Status
 

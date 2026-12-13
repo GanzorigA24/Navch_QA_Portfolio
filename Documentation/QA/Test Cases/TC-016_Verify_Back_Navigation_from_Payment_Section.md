@@ -46,7 +46,7 @@ Back navigation from the payment section skipped the address selection step and 
 
 ## Related Bug
 
-NAVCH-007
+BUG-007
 
 ## Status
 

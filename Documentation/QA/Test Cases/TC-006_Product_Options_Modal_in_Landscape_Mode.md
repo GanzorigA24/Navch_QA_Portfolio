@@ -47,7 +47,7 @@ The modal did not support scrolling in landscape mode. As a result, the Add to C
 
 ## Related Bug
 
-NAVCH-001
+BUG-001
 
 ## Status
 

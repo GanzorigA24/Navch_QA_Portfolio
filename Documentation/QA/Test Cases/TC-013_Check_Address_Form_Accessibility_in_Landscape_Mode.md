@@ -45,7 +45,7 @@ The form did not support scrolling properly in landscape mode, making some field
 
 ## Related Bug
 
-NAVCH-006
+BUG-006
 
 ## Status
 
