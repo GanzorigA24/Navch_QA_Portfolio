@@ -12,7 +12,7 @@ The goal of this project was to practice real-world QA activities, identify appl
 - **Platform:** Android
 - **Testing Environment:** Android Studio Emulator
 - **Computer OS:** Windows 11
-- **Testing Type:** Manual Functional Testing
+- **Testing Type:** Manual Application Testing
 
 ## Testing Objectives
 
@@ -26,7 +26,7 @@ The goal of this project was to practice real-world QA activities, identify appl
 
 ## Testing Approach
 
-The project used manual and exploratory testing.
+The project used manual testing, including functional and exploratory testing.
 
 Testing activities included:
 
@@ -41,15 +41,16 @@ Testing activities included:
 
 | Document | Description |
 |---|---|
-| [Test Plan](Test%20Plan/TestPlan.md) | Testing objectives, scope, and approach |
-| [Test Scenarios](Test%20Scenarios/TestScenarios.md) | High-level test scenarios |
-| [Detailed Test Cases](Test%20Cases/TestCases.md) | Detailed test steps and expected results |
-| [Test Execution Report](Test%20Execution/TestExecutionReport.md) | Test execution summary and results |
-| [Bug Reports](Bug%20Reports/BugReports.md) | Documented application defects |
+| [Test Plan](Documentation/QA/Test%20Plan/TestPlan.md) | Testing objectives, scope, environment, and approach |
+| [Test Scenarios](Documentation/QA/Test%20Scenarios/TestScenarios.md) | 20 high-level test scenarios |
+| [Detailed Test Cases](Documentation/QA/Test%20Cases/) | 20 individual test cases with steps and expected results |
+| [Test Execution Report](Documentation/QA/Test%20Execution/TestExecutionReport.md) | Test execution summary and results |
+| [Bug Reports](Documentation/QA/Bug%20Reports/) | 10 individual bug reports |
+| [Improvement Suggestion](Documentation/QA/Bug%20Reports/NAVCH-SUG-001_Add_Option_to_Delete_Saved_Addresses.md) | Suggested improvement for address management |
 
 ## Testing Results
 
-A total of 20 test cases were documented and evaluated.
+A total of 20 test cases were executed.
 
 | Result | Total | Percentage |
 |---|---:|---:|
@@ -64,11 +65,11 @@ The main issues identified during testing included:
 
 - Inconsistent authentication behavior.
 - Shopping cart data not being saved consistently.
-- Application crash when entering special characters in the phone number field.
+- Application crashes when entering special characters in the phone number field.
 - Product and address form layout problems in landscape mode.
 - Unresponsive payment options.
 - Incorrect checkout navigation.
-- Profile information not being retained after restarting the app.
+- Profile information not being retained after restarting the application.
 
 **Additional Improvement Suggestion:** Add an option to delete saved addresses.
 
@@ -83,7 +84,7 @@ The main issues identified during testing included:
 - Test Execution
 - Bug Reporting
 - Defect Severity and Priority
-- GitHub Documentation
+- QA Documentation
 
 ## Tools and Technologies
 
