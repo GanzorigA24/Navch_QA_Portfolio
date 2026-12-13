@@ -46,7 +46,7 @@ The address was saved but did not appear immediately after saving. It appeared a
 
 ## Related Bug
 
-NAVCH-004 (Immediate address display issue is covered separately in TC-011.)
+BUG-004 (Immediate address display issue is covered separately in TC-011.)
 
 ## Status
 

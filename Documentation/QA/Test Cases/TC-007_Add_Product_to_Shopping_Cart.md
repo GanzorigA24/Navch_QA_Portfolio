@@ -45,7 +45,7 @@ Products could be added to the shopping cart during testing. Cart persistence is
 
 ## Related Bug
 
-NAVCH-003 (Cart persistence issue; covered separately in TC-008 and TC-009.)
+BUG-003 (Cart persistence issue; covered separately in TC-008 and TC-009.)
 
 ## Status
 
