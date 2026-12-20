@@ -1,10 +1,12 @@
-# Navch Android App – QA Portfolio
+# Navch Android App – Real-World QA Experience
 
-## Project Overview
+## Experience Overview
 
-This project demonstrates manual QA testing of the Navch Android application, an online shopping application where users can browse products, manage shopping carts, add delivery addresses, and use checkout features.
+This repository documents my volunteer QA testing experience with the Navch Android application, a real-world online shopping application where users can browse products, manage shopping carts, add delivery addresses, and use checkout features.
 
-The goal of this project was to practice real-world QA activities, identify application issues, and document testing results professionally.
+As a volunteer QA Tester, I performed manual testing to evaluate application functionality, identify issues, and document testing results professionally.
+
+This experience involved practical QA activities using a real Android application rather than a sample or independently developed application.
 
 ## Application Under Test
 
@@ -13,6 +15,7 @@ The goal of this project was to practice real-world QA activities, identify appl
 - **Testing Environment:** Android Studio Emulator
 - **Computer OS:** Windows 11
 - **Testing Type:** Manual Application Testing
+- **Role:** QA Tester (Volunteer)
 
 ## Testing Objectives
 
@@ -26,9 +29,9 @@ The goal of this project was to practice real-world QA activities, identify appl
 
 ## Testing Approach
 
-The project used manual testing, including functional and exploratory testing.
+I used manual testing techniques, including functional and exploratory testing.
 
-Testing activities included:
+My testing activities included:
 
 - Reviewing application functionality.
 - Creating test scenarios.
@@ -37,7 +40,7 @@ Testing activities included:
 - Identifying and documenting defects.
 - Summarizing testing results.
 
-## Project Documentation
+## QA Documentation
 
 | Document | Description |
 |---|---|
@@ -93,13 +96,14 @@ The main issues identified during testing included:
 - GitHub
 - Markdown
 
-## Project Outcome
+## Experience Summary
 
-This project provided practical experience in testing an Android shopping application and documenting defects from a QA perspective.
+This volunteer experience provided practical exposure to testing a real-world Android shopping application from a QA perspective.
 
-It helped develop skills in identifying application problems, writing structured test cases, reporting defects, and communicating testing results.
+Through this work, I developed experience in evaluating application behavior, identifying functional issues, writing structured test cases, documenting defects, and communicating testing results.
 
 ---
 
-**Project Type:** Personal QA Portfolio Project  
-**Role:** QA Tester
+**Experience Type:** Real-World Volunteer QA Experience  
+**Application:** Navch Android App  
+**Role:** QA Tester (Volunteer)
