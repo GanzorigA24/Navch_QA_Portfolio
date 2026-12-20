@@ -1,7 +1,7 @@
 # Navch Android Application – Test Plan
 
-**Experience:** Real-World Volunteer QA – Navch Android App
-**Role:** QA Tester (Volunteer) 
+**Experience:** Real-World Volunteer QA – Navch Android App  
+**Role:** QA Tester (Volunteer)  
 **Application:** Navch Android Application  
 **Testing Type:** Manual Application Testing  
 **Testing Approach:** Exploratory Testing and Functional Testing  
@@ -14,13 +14,13 @@
 
 ## 1. Introduction
 
-This document describes the test plan for the Navch Android application. The purpose of this project is to evaluate the application's functionality and usability through manual testing.
+This document describes the test plan for the Navch Android application. The purpose of this volunteer QA engagement was to evaluate the application's functionality and usability through manual testing.
 
 Exploratory testing was performed to identify potential defects and issues in different parts of the application. The findings from this testing were used to create structured test scenarios, detailed test cases, and bug reports.
 
 ## 2. Testing Objectives
 
-The main objectives of this project are:
+The main objectives of this testing engagement were:
 
 - Verify that the application's main features work as expected.
 - Identify functional and user interface defects.
@@ -35,7 +35,7 @@ The main objectives of this project are:
 
 ### 3.1 In Scope
 
-The following application features are included in testing:
+The following application features were included in testing:
 
 | Feature | Testing Focus |
 |---|---|
@@ -52,7 +52,7 @@ The following application features are included in testing:
 
 ### 3.2 Out of Scope
 
-The following areas are excluded from this testing project:
+The following areas were excluded from this testing engagement:
 
 - Performance and load testing.
 - Security penetration testing.
@@ -64,23 +64,23 @@ The following areas are excluded from this testing project:
 
 ## 4. Testing Approach
 
-The project uses manual testing techniques to evaluate the application's behavior.
+Manual testing techniques were used to evaluate the application's behavior.
 
 ### 4.1 Exploratory Testing
 
-Exploratory testing was performed without following predefined test cases. The tester explored application features, interacted with different elements, and identified unexpected behavior.
+Exploratory testing was performed without following predefined test cases. The application features were explored by interacting with different elements and identifying unexpected behavior.
 
 ### 4.2 Functional Testing
 
-Functional testing verifies whether application features work according to their expected behavior.
+Functional testing was used to verify whether application features worked according to their expected behavior.
 
 ### 4.3 Negative Testing
 
-Negative testing checks how the application handles invalid inputs, unexpected actions, and incorrect user behavior.
+Negative testing was used to check how the application handled invalid inputs, unexpected actions, and incorrect user behavior.
 
 ### 4.4 UI Testing
 
-UI testing evaluates the application's layout, visibility, responsiveness, and usability.
+UI testing was used to evaluate the application's layout, visibility, responsiveness, and usability.
 
 ## 5. Test Environment
 
@@ -94,9 +94,9 @@ UI testing evaluates the application's layout, visibility, responsiveness, and u
 | Testing Type | Manual Testing |
 | Testing Approach | Exploratory and Functional Testing |
 
-## 6. Test Deliverables
+## 6. QA Deliverables
 
-The following documents were created as part of this project:
+The following QA documents were prepared during this volunteer testing engagement:
 
 1. Test Plan
 2. Test Scenarios
@@ -106,38 +106,38 @@ The following documents were created as part of this project:
 
 ## 7. Entry Criteria
 
-Testing can begin when:
+Testing could begin when:
 
-- The application is available and can be launched.
-- The Android emulator is configured.
-- The tester has access to the application's main features.
-- A suitable network connection is available.
+- The application was available and could be launched.
+- The Android emulator was configured.
+- Access to the application's main features was available.
+- A suitable network connection was available.
 
 ## 8. Exit Criteria
 
-Testing is considered complete when:
+Testing was considered complete when:
 
-- Planned test scenarios have been documented.
-- Detailed test cases have been created and evaluated.
-- Identified defects have been documented.
-- Test execution results have been recorded.
-- The test execution report has been completed.
+- Planned test scenarios had been documented.
+- Detailed test cases had been created and evaluated.
+- Identified defects had been documented.
+- Test execution results had been recorded.
+- The test execution report had been completed.
 
 ## 9. Risks and Limitations
 
-Potential risks and limitations include:
+Potential risks and limitations included:
 
-- Application crashes may interrupt testing.
-- Network issues may affect application behavior.
-- Some features may depend on backend services.
-- Testing is limited to an Android emulator.
-- Application behavior may differ on physical devices.
-- Some defects may be difficult to reproduce consistently.
+- Application crashes could interrupt testing.
+- Network issues could affect application behavior.
+- Some features might depend on backend services.
+- Testing was limited to an Android emulator.
+- Application behavior might differ on physical devices.
+- Some defects might be difficult to reproduce consistently.
 
 ## 10. Conclusion
 
-This test plan establishes the scope, objectives, approach, and environment for testing the Navch Android application.
+This test plan establishes the scope, objectives, approach, and environment used to evaluate the Navch Android application.
 
-The project demonstrates practical manual QA testing skills through exploratory testing, functional testing, test case development, defect documentation, and test execution reporting.
+During this volunteer QA engagement, manual testing activities included exploratory testing, functional testing, test case development, defect documentation, and test execution reporting.
 
-The results are organized and maintained in this GitHub QA portfolio.
+The testing documentation and results are organized in this repository to demonstrate the QA work performed on a real-world Android application.

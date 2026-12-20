@@ -1,6 +1,6 @@
 # Navch Android Application – Test Scenarios
 
-**Experience:** Real-World Volunteer QA – Navch Android App
+**Experience:** Real-World Volunteer QA – Navch Android App  
 **Role:** QA Tester (Volunteer)  
 **Application:** Navch Android Application  
 **Testing Type:** Manual Testing  
@@ -71,8 +71,8 @@
 
 ## 7. Conclusion
 
-A total of 20 test scenarios were identified for the Navch Android application.
+A total of 20 test scenarios were identified for the Navch Android application during this volunteer QA engagement.
 
 These scenarios cover the application's main user workflows, including authentication, product selection, shopping cart functionality, address management, checkout, payment, and profile management.
 
-The scenarios were used as the foundation for creating detailed test cases and evaluating the application's functionality during manual testing.
+The scenarios provided the foundation for creating detailed test cases and evaluating the application's functionality through manual testing.

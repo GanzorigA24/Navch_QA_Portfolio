@@ -4,7 +4,9 @@
 
 | Field | Details |
 |---|---|
-| Project | Navch Android App |
+| Testing Engagement | Real-World Volunteer QA – Navch Android App |
+| Role | QA Tester (Volunteer) |
+| Application | Navch Android App |
 | Test Environment | Android Studio Emulator |
 | Computer OS | Windows 11 |
 | Testing Type | Manual Functional Testing and Exploratory Testing |
@@ -87,10 +89,16 @@ The testing identified 10 defects that require further investigation and correct
 
 ## Conclusion
 
-Manual functional and exploratory testing of the Navch Android application was completed.
+Manual functional and exploratory testing of the Navch Android application was completed as part of this volunteer QA engagement.
 
 The testing identified several issues affecting important application features, particularly authentication, shopping cart persistence, address management, checkout, payment selection, and profile data persistence.
 
 The module-level results show that User Profile and Address Management had the lowest pass rates during initial testing.
 
-The results provide a documented overview of the application's current behavior and a starting point for future bug fixes and retesting.
+This report provides a documented overview of the application's behavior during initial testing and a reference for future bug fixes and retesting.
+
+---
+
+**Experience Type:** Real-World Volunteer QA Experience  
+**Application:** Navch Android App  
+**Role:** QA Tester (Volunteer)
