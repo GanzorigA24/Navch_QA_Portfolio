@@ -1,6 +1,7 @@
 # Navch Android Application – Test Scenarios
 
-**Project:** Navch QA Portfolio  
+**Experience:** Real-World Volunteer QA – Navch Android App
+**Role:** QA Tester (Volunteer)  
 **Application:** Navch Android Application  
 **Testing Type:** Manual Testing  
 **Testing Approach:** Exploratory and Functional Testing  
